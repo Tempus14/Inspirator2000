@@ -143,7 +143,7 @@ class UserInterface:
         categories = {
             1: "Sisters",
             2: "Female Pose",
-            3: "Sexy Female Pose",
+            3: "Boudoir Pose",
             4: "Couple",
             5: "Male Pose",
             "Accessoire": "Accessoire"  # For the Accessoire button
@@ -273,7 +273,7 @@ class UserInterface:
         categories = {
             1: "Sisters",
             2: "Female Pose",
-            3: "Sexy Female Pose",
+            3: "Boudoir Pose",
             4: "Couple",
             5: "Male Pose",
             "Accessoire": "Accessoire"  # For the Accessoire button
